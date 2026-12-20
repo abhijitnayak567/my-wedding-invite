@@ -9,12 +9,14 @@ export function formatDigits(value, lang, pad = 2) {
   return str.replace(/\d/g, (d) => BENGALI_DIGITS[Number(d)]);
 }
 
+const base = import.meta.env.BASE_URL;
+
 export const PHOTOS = {
-  couple: "/images/couple-together.png",
-  groom: "/images/groom-abhijit.png",
-  bride: "/images/bride-amrita.png",
-  groomFamily: "/images/family-groom.png",
-  brideFamily: "/images/family-bride.png",
+  couple: `${base}images/couple-together.png`,
+  groom: `${base}images/groom-abhijit.png`,
+  bride: `${base}images/bride-amrita.png`,
+  groomFamily: `${base}images/family-groom.png`,
+  brideFamily: `${base}images/family-bride.png`,
 };
 
 export const VENUE_CONFIG = {
